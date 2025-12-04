@@ -1,0 +1,75 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+@layer components {
+    nav {
+        @apply p-4 w-full flex items-center justify-between
+               bg-[#1c283c] text-[#f0f4f8] shadow-2xl border-b border-black transition duration-300;
+    }
+
+    .round-btn {
+        @apply w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 text-black
+               hover:bg-black hover:text-white
+               shadow-md hover:shadow-lg
+               focus:outline-none focus:ring-2 focus:ring-[#f0f4f8]
+               transition duration-300 ease-in-out;
+    }
+
+    .nav-link {
+        @apply text-white px-4 py-2 rounded-lg font-semibold uppercase tracking-wide
+               hover:bg-black hover:text-white
+               active:bg-gray-800 active:text-white
+               shadow-md hover:shadow-xl
+               transition duration-300 ease-in-out;
+    }
+
+    .title {
+        @apply text-3xl mb-8 font-extrabold text-black tracking-tight
+               drop-shadow-xl uppercase;
+    }
+
+    .btn {
+        @apply relative bg-[#1c283c] text-white font-bold tracking-wide uppercase
+               p-3 rounded-lg block w-full
+               hover:bg-white hover:text-black
+               active:scale-95
+               shadow-lg hover:shadow-2xl
+               transition duration-300 ease-in-out
+               disabled:bg-gray-400 disabled:text-gray-200 disabled:cursor-not-allowed;
+    }
+
+    .error {
+        @apply text-sm text-red-600 mt-2 font-semibold uppercase tracking-wide;
+    }
+
+    .input {
+        @apply block w-full p-3 rounded-lg bg-white text-black
+               ring-1 ring-gray-400 focus:ring-2 focus:ring-[#1c283c]
+               placeholder-gray-500
+               shadow-sm focus:shadow-md
+               transition duration-300 ease-in-out mt-2;
+    }
+
+    label {
+        @apply text-sm font-semibold text-gray-800 uppercase tracking-wide;
+    }
+
+    .card {
+        @apply bg-white p-6 rounded-2xl shadow-xl border border-gray-300
+               hover:scale-105 hover:shadow-[0_20px_50px_rgba(0,0,0,0.7)]
+               transition duration-500 ease-in-out;
+    }
+
+    .username {
+        @apply py-3 pl-4 border-b border-black text-sm text-gray-900 font-bold uppercase tracking-wide;
+    }
+}
